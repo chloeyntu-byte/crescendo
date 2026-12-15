@@ -162,8 +162,8 @@ python3 scripts/run_tests.py                   # 引擎测试
 
 ## RF-FIELDWORK
 
-- 总站（全部工具、演示片与项目进展）：https://rf-fieldwork.pages.dev/?lang=zh
-- 本工具介绍页（含配音演示片）：https://rf-fieldwork.pages.dev/crescendo/?lang=zh
+- 总站（全部工具、演示片与项目进展）：https://rf-fieldwork.com/?lang=zh
+- 本工具介绍页（含配音演示片）：https://rf-fieldwork.com/crescendo/?lang=zh
 
 其他开源工具：
 

@@ -210,8 +210,8 @@ If you need one of these, or an example for your setup, please open a [GitHub is
 
 ## RF-FIELDWORK
 
-- Lab home (all tools, narrated films and progress): https://rf-fieldwork.pages.dev/?lang=en
-- This tool's page (with a narrated film): https://rf-fieldwork.pages.dev/crescendo/?lang=en
+- Lab home (all tools, narrated films and progress): https://rf-fieldwork.com/?lang=en
+- This tool's page (with a narrated film): https://rf-fieldwork.com/crescendo/?lang=en
 
 Other open-source tools:
 
